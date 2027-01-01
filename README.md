@@ -2,9 +2,17 @@
 
 [![Stars](https://img.shields.io/github/stars/ajaydhungel7/bedrock-agents-collab)](https://github.com/ajaydhungel7/bedrock-agents-collab/stargazers)
 [![Issues](https://img.shields.io/github/issues/ajaydhungel7/bedrock-agents-collab)](https://github.com/ajaydhungel7/bedrock-agents-collab/issues)
-[![License](https://img.shields.io/github/license/ajaydhungel7/bedrock-agents-collab)](https://github.com/ajaydhungel7/bedrock-agents-collab/blob/main/LICENSE)
 
-A Terraform-based infrastructure-as-code solution for deploying and managing collaborative AWS Bedrock agents. This project enables the orchestration of multiple AI agents working together to solve complex tasks using AWS Bedrock's generative AI capabilities.
+A Terraform-based infrastructure-as-code solution for deploying and managing collaborative AWS Bedrock agents. This project deploys Bedrock agents that collaborate on a workflow.
+
+## Why I built this
+
+One agent with one prompt gets messy fast. I built this to show Bedrock agents collaborating, with each agent owning a clear job, and all of it defined in Terraform. I presented this work at AWS Summit Toronto 2025.
+
+Key decisions I can explain: how agent collaborators are wired, why the knowledge base uses OpenSearch, and how IAM roles keep each agent scoped to what it needs.
+
+Trade-off: more agents means more moving parts to debug. For a simple task, one agent is better. Collaboration earns its cost when the workflow has distinct steps.
+
 
 ## 🚀 Features
 
